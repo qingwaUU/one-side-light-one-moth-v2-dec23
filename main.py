@@ -1,32 +1,32 @@
-"""One side light, one moth: a reusable image-prompt recipe.
+"""Usual place, softening shadow: a reusable image-prompt recipe.
 
-The recipe is deliberately small. Keep the subject sharp, light it from
-one side only, and put it against a worn plain background while it is
-mid-use -- being held, worn, opened, ridden, or otherwise caught in the
-middle of its ordinary job rather than posed for display. One side
-light gives every subject the same honest modelling: a bright edge, a
-falling shadow, and texture you can actually see. A worn background
-stops the scene looking like a showroom, and mid-use gives the subject
-a reason to be there.
+Swap only the bracketed subject. A face, a kettle, a dog, a bus, or a
+street corner all have a usual place, can be seen at eye level, and
+sit in plain daylight -- so nothing else in the prompt has to change
+when the subject does. Eye level keeps the viewpoint honest instead
+of heroic, and plain daylight refuses the flattering light that makes
+generated pictures look staged.
 
-The forced detail is the white moth blurring across one corner, named
-again on the second line so it cannot be dropped. It is small enough
-never to fight the subject, bright enough to register against almost
-anything, and its blur proves the moment was caught rather than staged.
+The one forced detail is the cast shadow softening as it stretches
+away from the subject, named again on the second line so it cannot
+be dropped. That is plain optics: the farther a shadow travels from
+what casts it, the softer its edge gets. A strawberry and a
+skyscraper obey the same rule, no extra prop has to be invented, and
+the softening edge quietly proves one real light source, real
+distance, and a surface the subject actually rests on or stands over.
 
-That is why it travels: swap in a portrait, a product, an animal, or a
-street subject and nothing else has to change. The light, the worn
-setting, the use, and the moth still agree with each other. There are
-no generic quality words doing empty work -- every word points at
-something a camera could show.
+No generic quality words do empty work here. Every word points at a
+place, a viewpoint, a light, or that one shadow. The entry is 135
+characters over exactly two lines, inside the 140-character gate
+even with the trailing newline the program writes.
 """
 
 import os
 
 ENTRY = (
-    "[subject] sharp in one side light, worn plain background, mid-use; "
-    "a white moth blurs across one corner.\n"
-    "A white moth, wings blurred."
+    "[subject] in its usual place, eye level, plain daylight; "
+    "its shadow softens as it stretches away\n"
+    "A cast shadow softening with distance."
 )
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
